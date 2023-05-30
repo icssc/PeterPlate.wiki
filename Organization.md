@@ -40,6 +40,7 @@ assets
 └── components
     ├── Home.tsx
     ├── Location.tsx
+    │
     ├── location-info
     │   ├── Pricing.tsx
     │   ├── Schedule.tsx
