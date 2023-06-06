@@ -19,6 +19,7 @@ This is a rough list of the ideas I have for ZotMeal
 - Research feasibility of deploying on UCI lab servers
 - Better error messages
 - Style and linting enforcement
+- Perhaps using Google Analytics?
 ## Frontend Changes
 - Display meals later in the day and for future days
 - Finish and release android version
