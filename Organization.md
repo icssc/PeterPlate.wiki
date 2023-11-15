@@ -4,28 +4,29 @@ Here is an overall map of the important files as seen in the project directory
 
 ```
 ├── app
-│   └── App.tsx
-│
 ├── zotmeal-vite
-│   └── src
-│       └── App.tsx
-│
 ├── shared
-│   └── components   <= front end changes here
-│       ├── Home.tsx
-│       └── ...
-│   
-├── node_modules
-└── package.json
+├── backend
+│
+└── node_modules
 ```
+### Development Folders
+
+The two main folders in which files will be modified in are the `shared` and `backend` folders.
+
+The `shared` folder contains all files that are shared between the website and app front end. This includes things like image assets, fonts, and React components.
+
+The `backend` folder contains all files used for the ZotMeal API. This includes the .js containing netlify functions.
+
+### Other Folders
 
 The `app` folder contains code from the **expo** package necessary to run the android version of ZotMeal. If there are any issues with the android version that do not appear on web, this is place to go.
 
 Similarly, the `zotmeal-vite` folder contains code from the **vite** package to run the web version of ZotMeal.
 
-The `shared/components` folder contains all the tsx files that modify the app's format. Both the mobile app and vite website refer to the shared components, so modifying the tsx files will affect both (specifically the App.tsx file refers to the components).
+For those not familar with Node.js, the `node_modules` folder contains all files for the packages used on ZotMeal (includes React, React-Native, and Vite). This file is purely a local file that does not exist in the git repository.
 
-## Components File Structure
+## Frontend Components File Structure
 
 Here is a diagram of the files contained in the `shared/assets` folder (not up-to date with current main, will change it to this soon)
 
@@ -42,14 +43,5 @@ assets
     ├── Location.tsx
     │
     ├── location-info
-    │   ├── Pricing.tsx
-    │   ├── Schedule.tsx
-    │   └── Themed-events.tsx
-    │
     └── meal-info
-        ├── Item.tsx
-        ├── ItemNutrition.tsx
-        ├── Menu.tsx
-        ├── Station.tsx
-        └── StationDetails.tsx
 ```
